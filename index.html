@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lesson of Grace in Teaching | Francis Su</title>
+  <meta name="description" content="An interactive presentation of Francis Su's award-winning lecture on unearned grace, worthiness, and human connection in education.">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body data-current-lang="en" data-theme="dark">
+
+  <!-- APP HEADER -->
+  <header class="app-header">
+    <div class="logo" onclick="window.scrollTo(0, 0)">
+      <span class="lang-en">The Lesson of Grace</span>
+      <span class="lang-tr">Lütuf Dersi</span>
+    </div>
+    <div class="nav-controls">
+      <!-- Language Switcher -->
+      <button class="btn-icon" id="lang-switch-btn" aria-label="Toggle Language">
+        <svg viewBox="0 0 24 24"><path d="M12.87 15.07l-2.54-2.51.03-.03c1.74-1.94 2.98-4.17 3.71-6.53H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/></svg>
+        <span id="lang-label">TR</span>
+      </button>
+      <!-- Theme Switcher -->
+      <button class="btn-icon" id="theme-switch-btn" aria-label="Toggle Dark/Light Mode">
+        <svg id="theme-icon-sun" class="theme-icon" viewBox="0 0 24 24" style="display:none;"><path d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.99 4.58c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41L5.99 4.58zm12.37 12.37c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41l-1.06-1.06zm1.06-12.37c-.39-.39-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06c.39-.38.39-1.02 0-1.41zm-12.37 12.37c-.39-.39-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06c.39-.38.39-1.02 0-1.41z"/></svg>
+        <svg id="theme-icon-moon" class="theme-icon" viewBox="0 0 24 24"><path d="M12.3 22h-.1c-5.5 0-10-4.5-10-10 0-4.8 3.5-8.9 8.2-9.8.5-.1 1 .3.9.8-.2 1 .1 2 .8 2.7.7.7 1.7 1 2.7.8.5-.1.9.3.8.9-.9 4.7-5 8.2-9.8 8.2zm-2.1-3.1c3.1 0 5.9-1.8 7.2-4.7-1-.2-2-.8-2.6-1.7-.9-1.2-1.1-2.8-.6-4.2.2-.6.7-1.1 1.2-1.4-1.3-.7-2.8-1-4.3-1-3.9 0-7.1 3.2-7.1 7.1s3.2 7.1 7.1 7.1z"/></svg>
+        <span id="theme-label" class="lang-en">Light</span>
+        <span id="theme-label-tr" class="lang-tr">Aydınlık</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MAIN SCROLLYTELLING PAGE -->
+  <main class="scrolly-container">
+    
+    <!-- LEFT STICKY INTERACTIVE CANVASES -->
+    <section class="visual-pane" aria-label="Interactive visual representation">
+      <div class="visual-canvas" id="canvas-target">
+        
+        <!-- INTRO WIDGET -->
+        <div class="visual-card-placeholder" id="widget-intro">
+          <canvas id="intro-particles-canvas" class="widget-canvas-bg"></canvas>
+          <div class="placeholder-icon" style="z-index: 2;">❦</div>
+          <h3 class="lang-en" style="font-size: 1.8rem; text-align: center; padding: 0 20px; z-index: 2;">The Lesson of Grace</h3>
+          <h3 class="lang-tr" style="font-size: 1.8rem; text-align: center; padding: 0 20px; z-index: 2;">Öğretimde Lütuf Dersi</h3>
+          <p class="lang-en" style="font-size: 0.95rem; margin-top: 10px; z-index: 2;">Scroll to begin the story...</p>
+          <p class="lang-tr" style="font-size: 0.95rem; margin-top: 10px; z-index: 2;">Hikayeye başlamak için kaydırın...</p>
+        </div>
+
+        <!-- WORTH SLIDER WIDGET -->
+        <div class="widget-slider-container" id="widget-worth" style="display:none;">
+          <div class="slider-header">
+            <span class="lang-en">Performance Level:</span>
+            <span class="lang-tr">Başarı / Performans Seviyesi:</span>
+            <span class="slider-val" id="perf-val">50%</span>
+          </div>
+          
+          <div class="graph-container">
+            <span class="graph-axis-label label-y lang-en">Worth (Değer) / Perf</span>
+            <span class="graph-axis-label label-y lang-tr">Değer / Başarı</span>
+            <span class="graph-axis-label label-x lang-en">Time</span>
+            <span class="graph-axis-label label-x lang-tr">Zaman</span>
+            
+            <svg class="graph-line" viewBox="0 0 400 180" id="slider-svg">
+              <!-- Grid background lines -->
+              <line x1="0" y1="90" x2="400" y2="90" stroke="var(--card-border)" stroke-width="1" stroke-dasharray="4 4" />
+              <line x1="0" y1="18" x2="400" y2="18" stroke="var(--card-border)" stroke-width="1" stroke-dasharray="4 4" />
+              
+              <!-- Intrinsic Human Worth Line (Always 100% flat at top) -->
+              <path class="line-worth" d="M 0 18 Q 200 18 400 18" />
+              
+              <!-- Performance Curve (fluctuating based on slider) -->
+              <path class="line-performance" id="performance-path" d="M 0 162 Q 100 120 200 90 T 400 90" />
+
+              <!-- Interactive indicators -->
+              <circle id="worth-dot" cx="200" cy="18" r="6" fill="var(--secondary)" />
+              <circle id="perf-dot" cx="200" cy="90" r="6" fill="var(--primary)" />
+            </svg>
+            <div class="graph-tooltip" id="graph-tooltip">Tooltip</div>
+          </div>
+          
+          <div class="slider-controls">
+            <input type="range" min="0" max="100" value="50" class="worth-slider" id="worth-slider-input" aria-label="Adjust academic performance level">
+            <div class="worth-verdict" id="worth-verdict-text">
+              <span class="lang-en">Your worth remains 100%.</span>
+              <span class="lang-tr">İnsani değeriniz hâlâ %100.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- COFFEE CUP WIDGET -->
+        <div class="coffee-widget-wrapper" id="widget-coffee" style="display:none;">
+          <div class="coffee-stream" id="coffee-stream"></div>
+          <div class="coffee-steam-container" id="steam-container">
+            <div class="steam-line"></div>
+            <div class="steam-line"></div>
+            <div class="steam-line"></div>
+          </div>
+          <div class="coffee-cup-container" id="cup-container" title="Click to pour coffee">
+            <div class="cup-handle"></div>
+            <div class="coffee-cup">
+              <div class="coffee-liquid" id="cup-liquid"></div>
+            </div>
+          </div>
+          <p class="coffee-caption" id="coffee-txt">
+            <span class="lang-en">"I'm sorry about your mother. Let me take you to coffee."</span>
+            <span class="lang-tr">"Anneniz için çok üzgünüm. Gelin size bir kahve ısmarlayayım."</span>
+          </p>
+          <div class="coffee-controls">
+            <button class="coffee-btn" id="coffee-pour-btn">
+              <span class="lang-en">Pour Coffee</span>
+              <span class="lang-tr">Kahve Doldur</span>
+            </button>
+            <button class="coffee-btn" id="coffee-sip-btn" style="display:none; background:var(--accent); box-shadow:0 4px 14px var(--accent-glow);">
+              <span class="lang-en">Take a Sip</span>
+              <span class="lang-tr">Bir Yudum Al</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- MATH FUN FACTS WIDGET -->
+        <div class="math-widget-container" id="widget-math" style="display:none;">
+          <!-- Card 1 (Möbius Strip) -->
+          <div class="math-card active" data-index="0">
+            <div class="card-title">Fun Fact #1</div>
+            <div class="card-visual" id="math-visual-mobius">
+              <!-- Möbius SVG loop -->
+              <svg viewBox="0 0 200 80" class="math-svg-canvas">
+                <path id="mobius-track" d="M30,40 C30,15 80,15 100,40 C120,65 170,65 170,40 C170,15 120,15 100,40 C80,65 30,65 30,40 Z" fill="none" stroke="var(--card-border)" stroke-width="8" stroke-linecap="round"/>
+                <path d="M30,40 C30,15 80,15 100,40 C120,65 170,65 170,40 C170,15 120,15 100,40 C80,65 30,65 30,40 Z" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round"/>
+                <circle id="mobius-dot" r="5" fill="var(--secondary)" style="filter: drop-shadow(0 0 4px var(--secondary));" />
+              </svg>
+            </div>
+            <div class="card-content lang-en">Möbius Strip: A surface with only one side and only one boundary component.</div>
+            <div class="card-content lang-tr">Möbius Şeridi: Sadece tek bir yüzü ve tek bir sınır çizgisi olan geometrik şekil.</div>
+            <div class="card-explanation lang-en">If you cut it down the middle, you get one large loop, not two separate ones! Math is full of beautiful surprises.</div>
+            <div class="card-explanation lang-tr">Ortadan ikiye kestiğinizde iki ayrı halka değil, birbirine geçmiş tek bir büyük halka elde edersiniz! Matematik sürprizlerle doludur.</div>
+          </div>
+          <!-- Card 2 (Banach-Tarski split) -->
+          <div class="math-card next" data-index="1">
+            <div class="card-title">Fun Fact #2</div>
+            <div class="card-visual" id="math-visual-banach">
+              <div class="banach-sphere" id="banach-root">
+                <div class="banach-piece" style="--bg: var(--primary); --dx: -1; --dy: -1;"></div>
+                <div class="banach-piece" style="--bg: var(--secondary); --dx: 1; --dy: -1;"></div>
+                <div class="banach-piece" style="--bg: var(--accent); --dx: -1; --dy: 1;"></div>
+                <div class="banach-piece" style="--bg: hsl(190, 80%, 50%); --dx: 1; --dy: 1;"></div>
+                <div class="banach-piece" style="--bg: hsl(300, 80%, 60%); --dx: 0; --dy: 0;"></div>
+              </div>
+              <div class="banach-caption lang-en">Click sphere to split</div>
+              <div class="banach-caption lang-tr">Bölmek için küreye tıklayın</div>
+            </div>
+            <div class="card-content lang-en">The Banach-Tarski Paradox: A solid ball can be split into 5 pieces and reassembled into two identical balls!</div>
+            <div class="card-content lang-tr">Banach-Tarski Paradoksu: Katı bir küre, 5 parçaya bölünüp yeniden birleştirilerek başlangıçtakiyle birebir aynı iki küreye dönüştürülebilir!</div>
+            <div class="card-explanation lang-en">It relies on non-measurable sets and the Axiom of Choice. Pure counter-intuitive beauty.</div>
+            <div class="card-explanation lang-tr">Ölçülemeyen kümelere ve Seçim Aksiyomuna dayanır. Tamamen sezgilere aykırı, kusursuz bir zihinsel güzellik.</div>
+          </div>
+          <!-- Card 3 (Odd Sum Grid) -->
+          <div class="math-card back" data-index="2">
+            <div class="card-title">Fun Fact #3</div>
+            <div class="card-visual" id="math-visual-oddsum">
+              <div class="oddsum-grid" id="oddsum-grid-container"></div>
+              <div class="oddsum-controls">
+                <div class="oddsum-text">
+                  <span class="lang-en">n = <span id="oddsum-n-val">3</span> (Sum = <span id="oddsum-sum-val">9</span>)</span>
+                  <span class="lang-tr">n = <span id="oddsum-n-val-tr">3</span> (Toplam = <span id="oddsum-sum-val-tr">9</span>)</span>
+                </div>
+                <input type="range" min="1" max="5" value="3" class="oddsum-slider" id="oddsum-slider-input" aria-label="Odd integers count">
+              </div>
+            </div>
+            <div class="card-content lang-en">Visual Proof: Sum of odd integers 1 + 3 + 5 + ... + (2n-1) always equals n² (a perfect square).</div>
+            <div class="card-content lang-tr">Görsel Kanıt: Tek sayıların toplamı 1 + 3 + 5 + ... + (2n-1) her zaman n² (tam kare) sayısına eşittir.</div>
+            <div class="card-explanation lang-en">Imagine dots arranged in L-shaped rings (gnomons). Fitting them together builds a perfect square grid.</div>
+            <div class="card-explanation lang-tr">Noktaları L-şeklinde halkalar halinde hayal edin. Bunları iç içe yerleştirmek mükemmel bir kare ızgara oluşturur.</div>
+          </div>
+          
+          <div class="deck-nav">
+            <button class="deck-btn" id="deck-prev-btn" aria-label="Previous Fun Fact">←</button>
+            <button class="deck-btn" id="deck-next-btn" aria-label="Next Fun Fact">→</button>
+          </div>
+        </div>
+
+        <!-- POSTCARD GENERATOR WIDGET -->
+        <div class="postcard-widget-container" id="widget-postcard" style="display:none;">
+          <div class="postcard-3d-wrapper">
+            <div class="postcard-inner" id="postcard-inner-el">
+              <!-- Front Side of Postcard -->
+              <div class="postcard-front" id="postcard-front-el">
+                <div class="postcard-front-design">
+                  <div class="postcard-front-icon">❦</div>
+                  <h3 class="lang-en">A Lesson of Grace</h3>
+                  <h3 class="lang-tr">Bir Lütuf Dersi</h3>
+                  <p class="lang-en">"Good things you didn't earn, but you got anyway."</p>
+                  <p class="lang-tr">"Hak etmediğiniz halde size sunulan güzellikler."</p>
+                </div>
+              </div>
+              <!-- Back Side of Postcard (Original Design) -->
+              <div class="postcard-back" id="postcard-preview-el">
+                <div class="postcard-left">
+                  <div class="postcard-message" id="p-card-msg">
+                    <span class="lang-en">"Thank you for believing in me when I doubted myself. Your grace changed my journey."</span>
+                    <span class="lang-tr">"Kendimden şüphe duyduğumda bana inandığınız için teşekkür ederim. Lütfunuz yolumu değiştirdi."</span>
+                  </div>
+                  <div class="postcard-signature" id="p-card-sig">~ Anonymous</div>
+                </div>
+                <div class="postcard-right">
+                  <div class="postcard-stamp">
+                    <div class="stamp-inner">✉</div>
+                  </div>
+                  <div class="postcard-address-lines">
+                    <div class="postcard-line"></div>
+                    <div class="postcard-line"></div>
+                    <div class="postcard-line"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="postcard-options">
+            <button class="coffee-btn" id="postcard-flip-btn" type="button" style="background: var(--primary); padding: 8px 16px;">
+              <span class="lang-en">Flip Card 🔄</span>
+              <span class="lang-tr">Kartı Çevir 🔄</span>
+            </button>
+            <div class="postcard-themes">
+              <button class="theme-dot-btn active" data-theme="theme-default" style="background: radial-gradient(circle, #15102a, #0b0918);" title="Default Theme"></button>
+              <button class="theme-dot-btn" data-theme="theme-gold" style="background: radial-gradient(circle, #3d2a08, #1c1303);" title="Gold Grace"></button>
+              <button class="theme-dot-btn" data-theme="theme-lavender" style="background: radial-gradient(circle, #2d1b4c, #130a24);" title="Lavender Fields"></button>
+              <button class="theme-dot-btn" data-theme="theme-ocean" style="background: radial-gradient(circle, #082d3d, #03131c);" title="Sea Breeze"></button>
+            </div>
+          </div>
+          
+          <form class="postcard-form" id="postcard-form-el" onsubmit="event.preventDefault();">
+            <textarea class="postcard-textarea" id="postcard-msg-input" placeholder="Type your message of grace here... / Lütuf mesajınızı buraya yazın..." maxlength="180"></textarea>
+            <input type="text" class="postcard-input" id="postcard-sig-input" placeholder="Your name (optional) / İsminiz (isteğe bağlı)" maxlength="30">
+            <div class="postcard-actions">
+              <button class="coffee-btn" id="postcard-copy-btn" type="button">
+                <span class="lang-en">Copy Text</span>
+                <span class="lang-tr">Metni Kopyala</span>
+              </button>
+              <button class="coffee-btn" id="postcard-gen-btn" type="button" style="background:var(--secondary); box-shadow:0 4px 14px var(--secondary-glow);">
+                <span class="lang-en">Export Card</span>
+                <span class="lang-tr">Kartı Çıkar</span>
+              </button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+      
+      <!-- Right Pane indicators -->
+      <div class="timeline-indicator" aria-hidden="true">
+        <div class="timeline-dot active" data-target-section="0"></div>
+        <div class="timeline-dot" data-target-section="1"></div>
+        <div class="timeline-dot" data-target-section="2"></div>
+        <div class="timeline-dot" data-target-section="3"></div>
+        <div class="timeline-dot" data-target-section="4"></div>
+        <div class="timeline-dot" data-target-section="5"></div>
+      </div>
+    </section>
+
+    <!-- RIGHT SCROLLING NARRATIVE TEXT -->
+    <section class="content-pane" id="scroll-text-pane" aria-label="Story content">
+      
+      <!-- Section 0: Hook & Pascal -->
+      <div class="scroll-section" data-widget-type="intro" id="sec-0">
+        <div class="section-meta">
+          <span class="lang-en">Introduction</span>
+          <span class="lang-tr">Giriş</span>
+        </div>
+        
+        <!-- English Content -->
+        <div class="lang-en">
+          <h2>The Lesson of Grace in Teaching</h2>
+          <p style="font-size: 1.15rem; font-weight: 400; color: var(--primary);">From weakness to wholeness, the struggle and the hope</p>
+          <p>This interactive web experience is based on the famous MAA Haimo Teaching Award Lecture given by <strong>Francis Edward Su</strong> at the Joint Mathematics Meetings on January 11, 2013.</p>
+          <blockquote>
+            "We know truth, not only by reason, but also by the heart."<br>
+            <span style="font-size: 0.9rem; float: right; font-weight: normal; margin-top: 10px;">— Blaise Pascal</span>
+          </blockquote>
+          <p>We often treat education as a clean ladder of achievements. We celebrate high scores, flawless proofs, and prestigious degrees. But the greatest lesson in teaching—and in life—runs in the opposite direction. It starts at our weakest points, where we are shown unearned goodness.</p>
+        </div>
+
+        <!-- Turkish Content -->
+        <div class="lang-tr">
+          <h2>Öğretimde Lütuf Dersi</h2>
+          <p style="font-size: 1.15rem; font-weight: 400; color: var(--primary);">Zayıflıktan bütünlüğe, mücadele ve umut</p>
+          <p>Bu interaktif web deneyimi, <strong>Francis Edward Su</strong> tarafından 11 Ocak 2013 tarihinde Ortak Matematik Toplantıları'nda verilen ünlü MAA Haimo Seçkin Öğretim Ödülü Konuşması'na dayanmaktadır.</p>
+          <blockquote>
+            "Gerçeği sadece aklımızla değil, kalbimizle de biliriz."<br>
+            <span style="font-size: 0.9rem; float: right; font-weight: normal; margin-top: 10px;">— Blaise Pascal</span>
+          </blockquote>
+          <p>Eğitimi genellikle başarı basamaklarından oluşan temiz bir merdiven gibi görürüz. Yüksek notları, kusursuz kanıtları ve prestijli diplomaları kutlarız. Oysa öğretimdeki—ve hayattaki—en büyük ders, tam tersi yönde ilerler. Bizim en zayıf anlarımızda, hak etmediğimiz bir nezaketle karşılaştığımız yerlerde başlar.</p>
+        </div>
+      </div>
+
+      <!-- Section 1: The Struggle & The Coffee Invitation -->
+      <div class="scroll-section" data-widget-type="coffee" id="sec-1">
+        <div class="section-meta">
+          <span class="lang-en">The Turning Point</span>
+          <span class="lang-tr">Dönüm Noktası</span>
+        </div>
+        
+        <!-- English Content -->
+        <div class="lang-en">
+          <h2>"You don't have what it takes"</h2>
+          <p>Twenty years before winning his teaching award, Francis Su was a struggling graduate student at Harvard. He was flailing in research and seeking validation, but finding only discouragement. At his lowest point, his advisor sat him down and said: <strong>"You don't have what it takes to be a successful mathematician."</strong></p>
+          <p>Deprived of his academic pride and with his PhD out of reach, he had to decide: Should he quit? Math was still beautiful to him, even in silence. He decided to change advisors instead. He chose <strong>Persi Diaconis</strong>.</p>
+          <p>Persi had shown him a simple, profound kindness semesters earlier. When Francis's mother passed away, Francis asked for an extension. Instead of assessing his performance, Persi responded:</p>
+          <blockquote style="border-left-color: var(--accent);">
+            "I'm really sorry about your mother. Let me take you to coffee."
+          </blockquote>
+          <p>That cup of coffee entered them into an authentic human community. It detached his worth as a person from his performance on an exam. It freed him to learn, because he knew: <em>even if I fail, I am still worth having coffee with.</em></p>
+        </div>
+
+        <!-- Turkish Content -->
+        <div class="lang-tr">
+          <h2>"Sende o yetenek yok"</h2>
+          <p>Öğretim ödülünü almadan yirmi yıl önce Francis Su, Harvard'da bocalayan bir lisansüstü öğrencisiydi. Araştırmalarında tıkanmış, yeteneğinin onaylanmasını beklerken sadece cesaret kırıcı dönütler alıyordu. En dip noktasındayken, danışmanı karşısına geçip şöyle dedi: <strong>"Başarılı bir matematikçi olmak için gereken niteliklere sahip değilsin."</strong></p>
+          <p>Akademik gururu yerle bir olmuş ve doktorası elinden kaçmak üzereyken bir karar vermeliydi: Bırakmalı mıydı? Matematik onun için, sessizlikte bile hâlâ güzeldi. Vazgeçmek yerine danışmanını değiştirmeye karar verdi. <strong>Persi Diaconis</strong>'i seçti.</p>
+          <p>Persi, dönemler önce ona basit ama derin bir nezaket göstermişti. Francis'in annesi vefat ettiğinde, ödevler için ek süre istemişti. Persi onun akademik başarısını tartmak yerine şöyle demişti:</p>
+          <blockquote style="border-left-color: var(--accent);">
+            "Anneniz için gerçekten çok üzgünüm. Gelin size bir kahve ısmarlayayım."
+          </blockquote>
+          <p>O bir fincan kahve, onları gerçek bir insani bağın içine soktu. İnsani değerini sınavdaki başarısından ayırdı. Öğrenmek için onu özgürleştirdi, çünkü artık biliyordu: <em>Başarısız olsam bile, ben hâlâ kahve içilmeye değer biriyim.</em></p>
+        </div>
+      </div>
+
+      <!-- Section 2: What is Grace? -->
+      <div class="scroll-section" data-widget-type="worth" id="sec-2">
+        <div class="section-meta">
+          <span class="lang-en">The Definition</span>
+          <span class="lang-tr">Tanım</span>
+        </div>
+        
+        <!-- English Content -->
+        <div class="lang-en">
+          <h2>Defining Grace</h2>
+          <p>This experience taught Francis the central lesson that would reshape his academic career and teaching philosophy:</p>
+          <blockquote style="background: var(--primary-glow); border-color: var(--secondary);">
+            <strong>GRACE:</strong> Good things you didn't earn or deserve, but you're getting them anyway.
+          </blockquote>
+          <p>Grace creates a healthy separation between <strong>performance</strong> and <strong>worthiness</strong>. In the academic world, we are caught in a trap where our identity depends entirely on achievements—grades, publications, tenure, awards. But when someone shows us grace, we realize we already have dignity.</p>
+          <p><strong>Interactive Exercise:</strong> Use the slider in the visual pane to adjust your academic "performance." Notice how the performance curve fluctuates, but the line of your intrinsic human worth remains steady, glowing, and completely untouched at 100%.</p>
+        </div>
+
+        <!-- Turkish Content -->
+        <div class="lang-tr">
+          <h2>Lütfu Tanımlamak</h2>
+          <p>Bu deneyim Francis'e, akademik kariyerini ve öğretim felsefesini yeniden şekillendirecek temel dersi öğretti:</p>
+          <blockquote style="background: var(--primary-glow); border-color: var(--secondary);">
+            <strong>LÜTUF (GRACE):</strong> Hak etmediğiniz veya kazanmadığınız halde size karşılıksız sunulan güzel şeyler.
+          </blockquote>
+          <p>Lütuf, <strong>başarı</strong> ile <strong>değerlilik</strong> arasında sağlıklı bir ayrım yaratır. Akademik dünyada, kimliğimizin tamamen başarılara—notlara, makalelere, unvanlara, ödüllere—bağlı olduğu bir tuzağa düşeriz. Ancak birisi bize lütuf gösterdiğinde, zaten onurlu ve değerli olduğumuzu fark ederiz.</p>
+          <p><strong>İnteraktif Alıştırma:</strong> Sol taraftaki kaydırıcıyı kullanarak akademik "başarı" seviyenizi değiştirin. Başarı eğrisinin nasıl dalgalandığını, ancak insani değer çizginizin %100'de tamamen sabit, parlak ve dokunulmaz kaldığını gözlemleyin.</p>
+        </div>
+      </div>
+
+      <!-- Section 3: The 4 Pillars of Grace in Teaching -->
+      <div class="scroll-section" data-widget-type="math" id="sec-3">
+        <div class="section-meta">
+          <span class="lang-en">The Pillars</span>
+          <span class="lang-tr">Direkler</span>
+        </div>
+        
+        <!-- English Content -->
+        <div class="lang-en">
+          <h2>The Four Pillars of Grace in the Classroom</h2>
+          <p>How does grace manifest in daily teaching? Francis outlines four distinct levels, moving from the easiest actions to the hardest:</p>
+          
+          <div style="margin-left: 20px; display: flex; flex-direction: column; gap: 15px;">
+            <p><strong>1. Giving Grace to Students:</strong> Simple unearned acts—bringing donuts to 8 AM classes, memorizing every student's name (not just the top achievers), and starting lectures with 5-minute <em>"Math Fun Facts"</em> that will never be tested, just to share the pure joy of the subject.</p>
+            <p><strong>2. Understanding Grace in our Teaching:</strong> Realizing our performance doesn't define us. This gives us the freedom to run experiments, fail in the classroom, step back, and let students lead. Francis experienced this when he hesitantly put his Real Analysis lectures on YouTube, opening mathematical access to thousands of non-traditional learners worldwide.</p>
+            <p><strong>3. Communicating Grace in the Struggle:</strong> Treating C-grade students with the same dignity as A-grade students. Validating that a healthy confusion is where true learning begins, and assessing work justly without tarnishing a student's self-worth.</p>
+            <p><strong>4. Sharing Grace in our Weakness:</strong> Being vulnerable. Admitting to students when we struggle, when we are underprepared, or when personal crises disrupt our roles. Vulnerability allows us to connect and, occasionally, receive grace back from our students.</p>
+          </div>
+          
+          <p style="margin-top: 25px;"><strong>Interactive Deck:</strong> Browse through some typical "Math Fun Facts" on the left to see the kind of pure, un-tested mathematical beauty Francis shares with his classes.</p>
+        </div>
+
+        <!-- Turkish Content -->
+        <div class="lang-tr">
+          <h2>Sınıfta Lütfun Dört Sütunu</h2>
+          <p>Lütuf günlük öğretime nasıl yansır? Francis, en kolay eylemlerden en zorlarına doğru ilerleyen dört farklı seviye tanımlar:</p>
+          
+          <div style="margin-left: 20px; display: flex; flex-direction: column; gap: 15px;">
+            <p><strong>1. Öğrencilere Lütuf Sunmak:</strong> Hak edilmemiş küçük iyilikler yapmak—sabah 8'deki derse çörek getirmek, sadece en başarılı olanların değil tüm öğrencilerin isimlerini ezberlemek ve sırf konunun saf neşesini paylaşmak için asla sınavda çıkmayacak 5 dakikalık <em>"Matematik Eğlenceli Gerçekleri"</em> ile derse başlamak.</p>
+            <p><strong>2. Öğretimimizde Lütuf Kavramını Anlamak:</strong> Kendi başarımızın bizi tanımlamadığını fark etmek. Bu bize sınıfta yeni deneyler yapma, başarısız olma ve geri çekilip liderliği öğrencilere bırakma özgürlüğü verir. Francis, Reel Analiz derslerini YouTube'da paylaşarak dünya çapındaki binlerce dezavantajlı öğrenciye matematiğin kapısını açtığında bunu bizzat yaşadı.</p>
+            <p><strong>3. Mücadelede Lütuf İletişimi Kurmak:</strong> Notu C olan öğrencilere, A alanlarla aynı değeri göstermek. Sağlıklı bir kafa karışıklığının gerçek öğrenmenin başladığı yer olduğunu onaylamak ve öğrencilerin öz değerlerini zedelemeden çalışmalarını adilce ve nezaketle değerlendirmek.</p>
+            <p><strong>4. Zayıflıklarımızda Lütuf Paylaşmak:</strong> Savunmasız ve açık olmak. Zorlandığımızda, hazırlıksız olduğumuzda veya kişisel krizler işimizi aksattığında bunu öğrencilere itiraf etmek. Savunmasızlık, bağ kurmamızı ve zaman zaman öğrencilerimizden lütuf geri almamızı sağlar.</p>
+          </div>
+          
+          <p style="margin-top: 25px;"><strong>İnteraktif Kartlar:</strong> Francis'in sınıflarıyla paylaştığı saf, sınav dışı matematiksel güzellik türlerini görmek için sol taraftaki "Matematik Eğlenceli Gerçekleri" kartlarına göz atın.</p>
+        </div>
+      </div>
+
+      <!-- Section 4: Simeon's Story -->
+      <div class="scroll-section" data-widget-type="intro" id="sec-4">
+        <div class="section-meta">
+          <span class="lang-en">The Impact</span>
+          <span class="lang-tr">Etki</span>
+        </div>
+        
+        <!-- English Content -->
+        <div class="lang-en">
+          <h2>Simeon's Graduation Speech</h2>
+          <p>The power of grace is best captured by a speech given by Simeon, a math major, to his parents at his Harvey Mudd graduation:</p>
+          <blockquote style="font-size: 1.15rem; border-left-color: var(--secondary);">
+            "Real Analysis was perhaps the hardest class I’ve taken, and my first experience of struggling in math. I felt incompetent... the 'gateway' to mathematics never felt so narrow...<br><br>
+            During that semester I was doing a book study with Professor Su outside of class. I felt really unworthy to be hanging out with him because I wasn't doing so well in his class. But at our last meeting, he said, <strong>'I want students to understand that professors don't value students based on their academic performance'</strong>... to hear that I wasn't just a letter grade or a number on my transcript, but a valuable person, was perhaps the most incredible moment of my college career."
+          </blockquote>
+          <p>When teachers build relationships rooted in grace rather than transactional performance, they establish a foundation of trust where students can fail safely, grow genuinely, and truly thrive.</p>
+        </div>
+
+        <!-- Turkish Content -->
+        <div class="lang-tr">
+          <h2>Simeon'un Mezuniyet Konuşması</h2>
+          <p>Lütfun gücü en iyi, bir matematik mezunu olan Simeon'un Harvey Mudd mezuniyet töreninde ailelere yaptığı konuşmayla özetlenebilir:</p>
+          <blockquote style="font-size: 1.15rem; border-left-color: var(--secondary);">
+            "Reel Analiz belki de aldığım en zor dersti ve matematikte bocaladığım ilk deneyimimdi. Kendimi yetersiz hissettim... matematiğe açılan 'kapı' hiç bu kadar dar görünmemişti...<br><br>
+            O dönem Profesör Su ile ders dışında bir kitap çalışması yapıyorduk. Sınıfta pek başarılı olamadığım için onunla vakit geçirmeye kendimi layık görmüyordum. Ancak son buluşmamızda şöyle dedi: <strong>'Öğrencilerin, profesörlerin onlara akademik başarılarına göre değer vermediğini anlamalarını istiyorum.'</strong>... Sadece bir harf notu veya transkriptteki bir sayı olmadığımı, değerli bir insan olduğumu duymak, üniversite hayatımın muhtemelen en inanılmaz anıydı."
+          </blockquote>
+          <p>Öğretmenler ilişkilerini işlemsel performans yerine lütufla kurduklarında; öğrencilerin güvenle başarısız olabileceği, içtenlikle büyüyebileceği ve gerçekten gelişebileceği bir güven temeli oluştururlar.</p>
+        </div>
+      </div>
+
+      <!-- Section 5: The Postcard of Grace -->
+      <div class="scroll-section" data-widget-type="postcard" id="sec-5">
+        <div class="section-meta">
+          <span class="lang-en">Reflection</span>
+          <span class="lang-tr">Düşünceler</span>
+        </div>
+        
+        <!-- English Content -->
+        <div class="lang-en">
+          <h2>A Postcard of Grace</h2>
+          <p>Grace is a gift. But it is also a chain reaction. Learning to receive grace makes us better equipped to give grace. Years after Persi Diaconis took Francis to coffee, a student came to Francis asking for an extension because his father was dying of cancer. Francis knew exactly what to do.</p>
+          <p>Who showed you grace on your educational journey? Was it a teacher, a mentor, or a peer who let you know that you were worth having coffee with, regardless of your score?</p>
+          <p><strong>Interactive Postcard:</strong> Use the editor on the left to write a postcard to a teacher who showed you grace. You can copy the text or export the card as a beautiful visual keepsake.</p>
+        </div>
+
+        <!-- Turkish Content -->
+        <div class="lang-tr">
+          <h2>Bir Lütuf Postkartı</h2>
+          <p>Lütuf bir hediyedir. Ama aynı zamanda bir zincirleme reaksiyondur. Lütuf almayı öğrenmek, bizi lütuf verme konusunda daha donanımlı hale getirir. Persi Diaconis'in Francis'i kahveye götürmesinden yıllar sonra, bir öğrenci babasının kanserden ölmek üzere olduğunu söyleyerek Francis'ten ek süre istemişti. Francis ne yapacağını çok iyi biliyordu.</p>
+          <p>Eğitim yolculuğunuzda size kim lütuf gösterdi? Aldığınız not ne olursa olsun, sizin kahve içilmeye değer bir insan olduğunuzu hissettiren bir öğretmen, bir akıl hocası ya da bir arkadaşınız oldu mu?</p>
+          <p><strong>İnteraktif Postkart:</strong> Sol taraftaki düzenleyiciyi kullanarak size lütuf gösteren bir öğretmene postkart yazın. Yazdığınız metni kopyalayabilir veya kartı görsel bir hatıra olarak dışa aktarabilirsiniz.</p>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- APP FOOTER -->
+  <footer class="app-footer">
+    <div class="footer-quote">
+      <span class="lang-en">"We know truth, not only by reason, but also by the heart."</span>
+      <span class="lang-tr">"Gerçeği sadece aklımızla değil, kalbimizle de biliriz."</span>
+    </div>
+    <div>
+      <p style="font-size: 0.85rem;">
+        <span class="lang-en">Based on Francis Su's Math Yawp Essay. Designed with 💜 in Planning Mode.</span>
+        <span class="lang-tr">Francis Su'nun Math Yawp makalesine dayanmaktadır. Planlama Modunda 💜 ile tasarlandı.</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
